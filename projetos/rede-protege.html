@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR" class="night-mode">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Um canal para relatar bullying na escola, receber um protocolo e acompanhar o que acontece depois que o relato é enviado.">
+  <meta name="theme-color" content="#321f56">
+  <title>Rede Protege | Miguel Pacheco Teixeira</title>
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+  <script src="../workshop.js" defer></script>
+  <script src="../radio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <main class="shell" id="conteudo">
+    <article>
+      <header class="project-hero">
+        <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> / <span aria-current="page">Rede Protege</span></p>
+        <div class="profile-panel">
+          <div class="window-bar"><span>rede-protege.html</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          <div class="detail-grid">
+            <div class="detail-copy"><p class="eyebrow">PLATAFORMA WEB / 2026</p><h1>Rede Protege<span class="title-period">.</span></h1><p>Um canal para relatar bullying na escola, receber um protocolo e acompanhar o que acontece depois que o relato é enviado.</p><div class="hero-actions"><a class="button solid" href="https://github.com/x86-i386/Rede-Protege">Código e documentação</a></div></div>
+            <div class="detail-media card-picture case-abstract" aria-hidden="true"><span class="case-mark">[+]</span></div>
+          </div>
+        </div>
+      </header>
+      <div class="case-layout">
+        <div class="panel-content case-details">
+          <section>
+            <h2>Da ideia da equipe ao sistema</h2>
+            <p>A equipe já tinha a proposta e o design do Rede Protege. Minha parte foi tirar a plataforma do papel. Programei a interface e o backend com Node.js, Express e MariaDB, do primeiro formulário ao painel da equipe pedagógica.</p>
+            <p>O fluxo é pseudoanônimo. O sistema usa a matrícula para validar o acesso e entrega um protocolo para acompanhar o relato. A equipe pedagógica lê o que chegou e atualiza o status pelo painel. A matrícula serve ao controle de acesso e o protocolo serve ao acompanhamento.</p>
+          </section>
+          <section>
+            <h2>Quando o código e o banco discordaram</h2>
+            <p>Na implantação, a consulta por protocolo e a atualização do status devolviam erro. O código esperava um campo de observações que a versão exportada do banco ainda não tinha. A documentação registra a correção no esquema e a conferência que ajuda a detectar esse tipo de divergência.</p>
+            <p>Além de programar a plataforma, documentei como implantar e manter o serviço em nuvem na Oracle Cloud. Isso deixa o caminho registrado para quem precisar retomar o trabalho depois da feira.</p>
+          </section>
+          <section>
+            <h2>A apresentação na MNR</h2>
+            <p>O Rede Protege recebeu menção honrosa na etapa estadual da Mostra Nacional de Robótica, em Volta Redonda. Na mostra, eu estava inscrito pela Flora e contribuí com o desenvolvimento técnico do Rede Protege.</p>
+          </section>
+        </div>
+        <aside aria-label="Ficha técnica">
+          <div class="profile-panel case-facts">
+            <div class="window-bar"><span>ficha.txt</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+            <div class="panel-content"><h2>Ficha técnica</h2><dl>
+          <dt>Minha atuação</dt><dd>Desenvolvimento da plataforma web e documentação</dd>
+          <dt>Tecnologias</dt><dd>Node.js, Express, MariaDB e Oracle Cloud</dd>
+          <dt>Reconhecimento</dt><dd>Menção honrosa na etapa estadual da MNR</dd>
+            </dl></div>
+          </div>
+          
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer shell"><p>© 2026 Miguel Pacheco Teixeira <span>·</span> Feito à mão em HTML, CSS e JavaScript.</p><button class="motion-toggle" type="button" aria-pressed="false" hidden>Pausar animações</button><a href="../index.html#projetos">Todos os projetos</a></footer>
+</body>
+</html>

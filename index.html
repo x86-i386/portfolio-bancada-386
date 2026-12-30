@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR" class="night-mode">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Miguel Pacheco Teixeira. Projetos em desenvolvimento de software, hardware, robótica e tecnologia assistiva.">
+  <meta name="theme-color" content="#321f56">
+  <title>Meu portfólio | Miguel Pacheco Teixeira</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="workshop.js" defer></script>
+  <script src="radio.js" defer></script>
+  <script src="github.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <main id="conteudo" class="shell">
+    <div class="site-banner">
+      <div><p>Bancada digital</p><span>Meu portfólio</span></div>
+      <canvas class="banner-art" width="340" height="74" aria-hidden="true"></canvas>
+    </div>
+    <div class="welcome-layout">
+      <aside class="directory window" aria-label="Atalhos">
+        <div class="window-bar"><span>Índice do site</span><span class="window-glyph" aria-hidden="true">▤</span></div>
+        <nav aria-label="Atalhos do portfólio">
+          <a href="#projetos"><span class="shortcut-icon folder" aria-hidden="true"></span>Projetos</a>
+          <a href="#github"><span class="shortcut-icon bench" aria-hidden="true"></span>GitHub</a>
+          <a href="#trajetoria"><span class="shortcut-icon clock" aria-hidden="true"></span>Trajetória</a>
+          <a href="#sobre"><span class="shortcut-icon person" aria-hidden="true"></span>Sobre mim</a>
+          <a href="assets/curriculo-miguel.pdf"><span class="shortcut-icon file" aria-hidden="true"></span>Currículo</a>
+          <a href="#contato"><span class="shortcut-icon mail" aria-hidden="true"></span>Contato</a>
+        </nav>
+        <div class="directory-footer"><span aria-hidden="true">✳</span> Feito à mão</div>
+      </aside>
+      <section class="hero window" aria-labelledby="nome">
+        <div class="window-bar"><span><span class="window-glyph" aria-hidden="true">▣</span> &nbsp;inicio.html</span><div class="window-controls" aria-hidden="true"><i></i><i></i></div></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">PORTFÓLIO PESSOAL <span aria-hidden="true">/</span> RIO DE JANEIRO</p>
+            <h1 id="nome">Miguel Pacheco Teixeira<span class="title-period">.</span></h1>
+            <p class="hero-fields">Software · Hardware · Robótica</p>
+            <p class="hero-description">Desenvolvo aplicações web e mobile e monto protótipos de robótica e tecnologia assistiva. Aqui eu reúno o que fiz, da bancada ao código.</p>
+            <div class="hero-actions"><a class="button solid" href="#projetos">Explorar projetos</a><a class="button subtle" href="https://github.com/x86-i386">GitHub</a></div>
+          </div>
+        </div>
+        <div class="status-bar">
+          <div class="stack-items" aria-label="Ferramentas que uso"><span>Node.js</span><span>Flutter</span><span>ESP32</span><span>KiCad</span><span>Linux</span><span>Docker</span></div>
+          <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pausar animações</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="project-section window" id="projetos" aria-labelledby="projetos-title">
+      <div class="window-bar"><span><span class="window-glyph" aria-hidden="true">▣</span> &nbsp;arquivo de projetos</span><div class="window-controls" aria-hidden="true"><i></i><i></i></div></div>
+      <div class="project-content">
+      <div class="section-heading">
+        <div><h2 id="projetos-title">Projetos</h2></div>
+        <div class="filters" role="group" aria-label="Filtrar projetos" hidden>
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+          <button class="filter" type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+        </div>
+      </div>
+      <p class="visually-hidden" id="project-count" role="status"></p>
+      <div class="project-grid">
+        <article class="project-card" data-kind="software">
+          <a class="card-link" href="projetos/flora.html">
+            <div class="card-picture flora"><img src="assets/flora.webp" alt="Miguel e Steffany ao lado do banner da FECIVALE" width="1100" height="825" loading="lazy"><span class="card-label">APP MOBILE</span></div>
+            <div class="card-copy"><div class="card-title"><h3>Flora</h3><span>2026</span></div><p>Plataforma que reúne observações de estudantes, famílias e professores para apoiar o acompanhamento pedagógico.</p><span class="card-stack">Flutter / Node.js / MariaDB</span></div>
+          </a>
+        </article>
+        <article class="project-card" data-kind="software">
+          <a class="card-link" href="projetos/urbanlink.html">
+            <div class="card-picture urbanlink">
+              <canvas class="route-art" width="640" height="330" aria-hidden="true"></canvas>
+              <span class="card-label">PLATAFORMA WEB</span>
+              <span class="route-readout" aria-hidden="true">MAPA ILUSTRADO</span>
+            </div>
+            <div class="card-copy"><div class="card-title"><h3>UrbanLink Flow</h3><span>2026</span></div><p>Projeto final do SENAI para gerenciar entregas e frota e simular rotas urbanas.</p><span class="card-stack">Node.js / PostgreSQL / Leaflet</span></div>
+          </a>
+        </article>
+        <article class="project-card" data-kind="hardware">
+          <a class="card-link" href="projetos/sensus.html">
+            <div class="card-picture sensus"><img src="assets/sensus.webp" alt="Protótipo físico do mapa tátil do Sensus" width="1120" height="840" loading="lazy"><span class="card-label">TECNOLOGIA ASSISTIVA</span></div>
+            <div class="card-copy"><div class="card-title"><h3>Sensus</h3><span>2026</span></div><p>Mapa áudio-tátil para orientar pessoas com deficiência visual pela escola.</p><span class="card-stack">ESP32 / DFPlayer / Impressão 3D</span></div>
+          </a>
+        </article>
+        <article class="project-card compact" data-kind="software">
+          <a class="card-link" href="projetos/rede-protege.html"><div class="card-copy"><span class="mini-icon" aria-hidden="true">[+]</span><div class="card-title"><h3>Rede Protege</h3><span>2026</span></div><p>Canal escolar para relatos pseudoanônimos de bullying, com consulta por protocolo.</p><span class="card-stack">Express / MariaDB / Oracle Cloud</span></div></a>
+        </article>
+        <article class="project-card compact" data-kind="hardware software">
+          <a class="card-link" href="projetos/smart-vision.html"><div class="card-copy"><span class="mini-icon" aria-hidden="true">&lt;O&gt;</span><div class="card-title"><h3>Smart Vision</h3><span>2026</span></div><p>Faixa que detecta obstáculos e descreve em voz o que está ao redor. O processamento é local.</p><span class="card-stack">YOLO / Orange Pi Zero 2W</span></div></a>
+        </article>
+        <article class="project-card compact" data-kind="hardware">
+          <a class="card-link" href="projetos/ecoplant.html"><div class="card-copy"><span class="mini-icon" aria-hidden="true">\|/</span><div class="card-title"><h3>EcoPlant</h3><span>Robótica escolar</span></div><p>Protótipo de irrigação automática criado no itinerário de robótica.</p><span class="card-stack">Prototipagem / Automação</span></div></a>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="github-section window" id="github" aria-labelledby="github-title">
+      <div class="window-bar"><span><span class="window-glyph" aria-hidden="true">▤</span> &nbsp;x86-i386 / repositórios públicos</span></div>
+      <div class="project-content">
+        <div class="section-heading">
+          <h2 id="github-title">Meus projetos no GitHub</h2>
+          <a class="button subtle" href="https://github.com/x86-i386?tab=repositories">Abrir no GitHub</a>
+        </div>
+        <ul class="repo-list" id="github-repos">
+          <li><a href="https://github.com/x86-i386/Senai-TCC">Senai-TCC</a><span>JavaScript</span><p>Código do UrbanLink Flow, meu projeto final do SENAI.</p></li>
+          <li><a href="https://github.com/x86-i386/flora_app">flora_app</a><span>Dart</span><p>Aplicativo Flutter da Flora.</p></li>
+          <li><a href="https://github.com/x86-i386/Rede-Protege">Rede-Protege</a><span>JavaScript</span><p>Código da plataforma web Rede Protege.</p></li>
+          <li><a href="https://github.com/x86-i386/Vini.AI">Vini.AI</a><p>Projeto do Hack&amp;Ética de 2025.</p></li>
+          <li><a href="https://github.com/x86-i386/VoiceShell">VoiceShell</a><span>Python</span></li>
+          <li><a href="https://github.com/x86-i386/Overflow">Overflow</a><span>C</span></li>
+        </ul>
+        <button class="button subtle repo-expand" id="github-expand" type="button" aria-expanded="false" aria-controls="github-repos" hidden>Ver todos os repositórios</button>
+      </div>
+    </section>
+
+    <div class="profile-grid">
+      <section class="profile-panel" id="trajetoria" aria-labelledby="trajetoria-title">
+        <div class="window-bar"><span>trajetoria.log</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        <div class="panel-content">
+          <h2 id="trajetoria-title">Trajetória</h2>
+          <ol class="timeline">
+            <li><time datetime="2026">2026</time><div><h3>Flora na FECIVALE</h3><p>Destaque Ciência, Respeito e Diversidade no IFSP. A Flora também conquistou bronze na OBT e 3º lugar na Mostra de Ciências da Univassouras.</p></div></li>
+            <li><time datetime="2026">2026</time><div><h3>Sensus no TBR</h3><p>Colaborei no protótipo da equipe SESI MARvel, premiada em Melhor Projeto de Mérito Científico.</p></div></li>
+            <li><span class="timeline-date">2025–26</span><div><h3>Olimpíadas e hackathons</h3><p>Participei da OBI em programação com Python e avancei à segunda fase da ONIA. No Hack&amp;Ética, trabalhei no <a href="https://github.com/x86-i386/Vini.AI">Vini.AI</a> em 2025 e com a equipe Smart Vision em 2026.</p></div></li>
+            <li><time datetime="2025">2025</time><div><h3>Robótica de competição</h3><p>Ajudei a montar e programei robôs com LEGO SPIKE Prime e Pybricks. A equipe ficou em 1º lugar na 4ª Batalha de Robôs do Espaço Conceito Banco do Brasil RJ.</p></div></li>
+          </ol>
+          <figure class="case-figure timeline-photo"><img src="assets/marvel.webp" alt="Equipe SESI MARvel reunida na competição de robótica" loading="lazy"><figcaption>Com a equipe SESI MARvel na Batalha de Robôs.</figcaption></figure>
+        </div>
+      </section>
+      <div class="profile-side">
+        <section class="profile-panel" id="sobre" aria-labelledby="sobre-title">
+          <div class="window-bar"><span>sobre.txt</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          <div class="panel-content">
+            <h2 id="sobre-title">Sobre mim</h2>
+            <p>Me empolgo quando o código precisa conversar com alguma coisa fora da tela. Pode ser um sensor, um botão num mapa tátil ou a pessoa que vai abrir um aplicativo pela primeira vez.</p>
+            <p>A Flora foi o projeto em que mais me envolvi. Ajudei a reunir o que estudantes, famílias e professores observam em momentos diferentes. Tenho orgulho desse trabalho porque acredito que ele pode ajudar a escola a perceber necessidades de apoio que acabam passando despercebidas.</p>
+            <p>Sou do Rio e concluí o técnico em Análise e Desenvolvimento de Sistemas na Firjan SENAI Maracanã. Tenho trabalhado mais com backend em Node.js e busco minha primeira vaga em desenvolvimento ou TI. Fora do código, gosto de fotografar, filmar e editar as apresentações dos projetos.</p>
+            <a class="text-link" href="assets/curriculo-miguel.pdf">Currículo em PDF</a>
+          </div>
+        </section>
+        <section class="bench-notes window" id="caderno" aria-labelledby="bench-notes-title">
+          <div class="window-bar">
+            <h2 id="bench-notes-title">Caderno de bancada</h2>
+            <div class="bench-note-controls" hidden>
+              <button type="button" data-note-step="-1" aria-label="Nota anterior" aria-controls="bench-note-pages">‹</button>
+              <button type="button" data-note-step="1" aria-label="Próxima nota" aria-controls="bench-note-pages">›</button>
+            </div>
+          </div>
+          <div class="bench-note-pages" id="bench-note-pages" aria-live="polite">
+            <article class="bench-note">
+              <h3><a href="projetos/ecoplant.html">A caixa molhou bem no dia da feira</a></h3>
+              <img class="bench-note-photo" src="assets/ecoplant.webp" width="1000" height="563" alt="Protótipo de irrigação EcoPlant na feira escolar" loading="lazy">
+              <p>A rega automática tinha funcionado nos testes. A gente já fazia planos pra botar câmera e IA na próxima versão. Aí, no dia de apresentar, a caixa de papelão molhou e a rega parou. Ainda acho engraçado lembrar do tamanho dos planos e do problema que deu de verdade.</p>
+            </article>
+            <article class="bench-note" hidden>
+              <h3><a href="#trajetoria">Depois da pista, vinha o diário</a></h3>
+              <img class="bench-note-photo" src="assets/marvel-trofeu.webp" width="690" height="863" alt="Registro do troféu conquistado pela SESI MARvel na Batalha de Robôs" loading="lazy">
+              <p>Boa parte das minhas sextas era fazer um robô seguir a linha, perder a linha e voltar pra ela. Depois vinha a parte mais trabalhosa pra mim. No diário, eu anotava o que a gente tinha mudado, como o robô se saiu na pista e o que precisava voltar pra bancada.</p>
+            </article>
+            <article class="bench-note" hidden>
+              <h3><a href="projetos/flora.html">Minha primeira viagem foi com a Flora</a></h3>
+              <img class="bench-note-photo" src="assets/fecivale-turma.webp" width="1100" height="826" alt="Miguel e a turma da viagem de camiseta lilás na FECIVALE" loading="lazy">
+              <p>Fui com a Steffany pra Registro, junto do pessoal do Fala Livre, do Vulnus e do Rede Protege. No estande, gostei de ouvir o que estudantes e professores de Pedagogia achavam da Flora. Fora da feira, a resenha continuava nos quartos. Essa foto é bem a cara da viagem.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="contact-section" id="contato" aria-labelledby="contato-title">
+      <div><h2 id="contato-title">Contato</h2><p>Para vagas, projetos e colaborações.</p></div>
+      <div class="contact-links"><a class="button solid" href="mailto:mig.2612.mig@gmail.com">Enviar e-mail</a><a class="button subtle" href="https://www.linkedin.com/in/miguel-pacheco-teixeira/">LinkedIn</a><a class="button subtle" href="https://github.com/x86-i386">GitHub</a></div>
+    </section>
+  </main>
+  <footer class="site-footer shell"><p>© 2026 Miguel Pacheco Teixeira <span>·</span> Feito à mão em HTML, CSS e JavaScript.</p><a href="#conteudo">Voltar ao topo</a></footer>
+</body>
+</html>

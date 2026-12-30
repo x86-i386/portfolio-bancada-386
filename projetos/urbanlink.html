@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR" class="night-mode">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meu projeto final do SENAI foi uma plataforma para cadastrar entregas, acompanhar a frota e comparar trajetos antes de mandar os veículos pra rua.">
+  <meta name="theme-color" content="#321f56">
+  <title>UrbanLink Flow | Miguel Pacheco Teixeira</title>
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+  <script src="../workshop.js" defer></script>
+  <script src="../radio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <main class="shell" id="conteudo">
+    <article>
+      <header class="project-hero">
+        <p class="breadcrumb"><a href="../index.html#projetos">Projetos</a> / <span aria-current="page">UrbanLink Flow</span></p>
+        <div class="profile-panel">
+          <div class="window-bar"><span>urbanlink.html</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          <div class="detail-grid">
+            <div class="detail-copy"><p class="eyebrow">PLATAFORMA WEB / 2026</p><h1>UrbanLink Flow<span class="title-period">.</span></h1><p>Meu projeto final do SENAI foi uma plataforma para cadastrar entregas, acompanhar a frota e comparar trajetos antes de mandar os veículos pra rua.</p><div class="hero-actions"><a class="button solid" href="https://github.com/x86-i386/Senai-TCC">Código e documentação</a></div></div>
+            <div class="detail-media card-picture urbanlink"><canvas class="route-art" width="640" height="330" aria-hidden="true"></canvas><span class="route-readout">Ilustração do roteamento</span></div>
+          </div>
+        </div>
+      </header>
+      <div class="case-layout">
+        <div class="panel-content case-details">
+          <section>
+            <h2>Da entrega ao mapa</h2>
+            <p>Quis juntar API, banco e mapa no mesmo projeto. No UrbanLink Flow, dá pra cadastrar uma entrega, consultar o endereço pelo CEP, acompanhar mudanças de status e ver a operação no painel. Também dá pra simular o efeito do trânsito, da demanda e da quantidade de veículos.</p>
+            <p>Desenvolvi a API em Node.js e Express, com PostgreSQL para persistir entregas, veículos, rotas e simulações. Os perfis de acesso separam quem opera o sistema de quem só consulta os dados. Usei Leaflet no mapa e Chart.js nos indicadores.</p>
+          </section>
+          <section>
+            <h2>A ordem das paradas e o caminho pelas ruas</h2>
+            <p>A parte que mais me interessou foi ligar o que a API calcula ao que aparece no mapa. O backend usa o vizinho mais próximo para sugerir a ordem das paradas. Em seguida, o OSRM calcula o trajeto pelas ruas tanto para essa ordem quanto para a sequência original. Assim, o painel consegue comparar os dois percursos.</p>
+            <p>Se o serviço de rotas fica indisponível, a API ainda devolve uma estimativa calculada a partir das coordenadas. O resultado identifica qual modo foi usado. Isso mantém a simulação utilizável e deixa claro de onde veio o número que a interface mostra.</p>
+          </section>
+          <section>
+            <h2>Como rodar e conferir o projeto</h2>
+            <p>Documentei a API com Swagger e preparei o ambiente completo com Docker. O repositório também tem um modo em memória para apresentar o sistema sem preparar o banco. Deixei testes automatizados e documentação de arquitetura e modelagem junto do código.</p>
+            <a class="text-link" href="https://github.com/x86-i386/Senai-TCC/blob/main/docs/ARQUITETURA.md">Documentação da arquitetura</a>
+          </section>
+        </div>
+        <aside aria-label="Ficha técnica">
+          <div class="profile-panel case-facts">
+            <div class="window-bar"><span>ficha.txt</span><div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+            <div class="panel-content"><h2>Ficha técnica</h2><dl>
+          <dt>Contexto</dt><dd>Projeto final do curso técnico em Análise e Desenvolvimento de Sistemas</dd>
+          <dt>Backend</dt><dd>Node.js, Express, PostgreSQL e Swagger</dd>
+          <dt>Interface e mapas</dt><dd>Leaflet, Chart.js e OSRM</dd>
+          <dt>Ambiente</dt><dd>Docker</dd>
+            </dl></div>
+          </div>
+          
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer shell"><p>© 2026 Miguel Pacheco Teixeira <span>·</span> Feito à mão em HTML, CSS e JavaScript.</p><button class="motion-toggle" type="button" aria-pressed="false" hidden>Pausar animações</button><a href="../index.html#projetos">Todos os projetos</a></footer>
+</body>
+</html>
